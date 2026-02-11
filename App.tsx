@@ -8,14 +8,12 @@ import AnalyticsPage from './pages/Analytics';
 import HolidaysPage from './pages/Holidays';
 import SettingsPage from './pages/Settings';
 import SummaryPage from './pages/Summary';
-import LoginPage from './pages/Login';
 import VacationsPage from './pages/Vacations';
 
 const App: React.FC = () => {
   return (
     <Router>
       <Routes>
-        <Route path="/login" element={<LoginPage />} />
         <Route path="/" element={<Dashboard />} />
         <Route path="/employees" element={<EmployeesPage />} />
         <Route path="/employees/new" element={<NewEmployeePage />} />

@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 
@@ -13,6 +14,7 @@ const Sidebar: React.FC = () => {
     { path: '/vacations', label: 'Férias', icon: 'flight_takeoff' },
     { path: '/analytics', label: 'Análises', icon: 'bar_chart' },
     { path: '/holidays', label: 'Feriados', icon: 'calendar_today' },
+    { path: '/summary', label: 'Consulta Individual', icon: 'person_search' },
   ];
 
   return (
@@ -67,16 +69,9 @@ const Sidebar: React.FC = () => {
             <p className="text-sm font-medium text-white truncate">Alex Morgan</p>
             <div className="flex items-center gap-1">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              <p className="text-[10px] text-slate-400 truncate uppercase font-bold tracking-wider">M365 Conectado</p>
+              <p className="text-[10px] text-slate-400 truncate uppercase font-bold tracking-wider">M365 Ativo</p>
             </div>
           </div>
-          <button 
-            onClick={() => navigate('/login')}
-            className="text-slate-400 hover:text-rose-400 transition-colors"
-            title="Sair"
-          >
-            <span className="material-icons text-xl">logout</span>
-          </button>
         </div>
       </div>
     </aside>
